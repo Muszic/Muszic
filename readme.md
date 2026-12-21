@@ -112,7 +112,7 @@ Public pull requests, grouped by the repositories where I contributed.
 </p>
 
 <p align="center">
-  <strong>6 repositories · 16 pull requests · 5 merged · 8 open · 3 closed without merge</strong><br/>
+  <strong>6 repositories · 16 pull requests · 5 merged · 7 open · 4 closed without merge</strong><br/>
   <a href="https://github.com/search?q=is%3Apr%20author%3AMuszic%20is%3Apublic%20-user%3AMuszic&type=pullrequests"><strong>Explore every public upstream pull request ↗</strong></a>
 </p>
 
@@ -127,12 +127,13 @@ Public pull requests, grouped by the repositories where I contributed.
 | [**google/googletest**](https://github.com/google/googletest) | UTF-8 output, flag parsing, and timestamp correctness | [1](https://github.com/google/googletest/pulls?q=is%3Apr%20author%3AMuszic%20is%3Amerged) | [2](https://github.com/google/googletest/pulls?q=is%3Apr%20author%3AMuszic%20is%3Aopen) | 0 |
 | [**ollama/ollama**](https://github.com/ollama/ollama) | OpenAI-compatible response IDs and streaming behavior | 0 | [2](https://github.com/ollama/ollama/pulls?q=is%3Apr%20author%3AMuszic%20is%3Aopen) | 0 |
 | [**tenstorrent/tt-polaris**](https://github.com/tenstorrent/tt-polaris) | Upstream fixes, tests, and product improvements | 0 | [2](https://github.com/tenstorrent/tt-polaris/pulls?q=is%3Apr%20author%3AMuszic%20is%3Aopen) | 0 |
-| [**microsoft/SharePoint-Embedded-VS-Code-Extension**](https://github.com/microsoft/SharePoint-Embedded-VS-Code-Extension) | Clearer non-admin development experience | 0 | [1](https://github.com/microsoft/SharePoint-Embedded-VS-Code-Extension/pulls?q=is%3Apr%20author%3AMuszic%20is%3Aopen) | 0 |
+| [**microsoft/SharePoint-Embedded-VS-Code-Extension**](https://github.com/microsoft/SharePoint-Embedded-VS-Code-Extension) | Clearer non-admin development experience | 0 | 0 | [1](https://github.com/microsoft/SharePoint-Embedded-VS-Code-Extension/pulls?q=is%3Apr%20author%3AMuszic%20is%3Aclosed%20is%3Aunmerged) |
 
 #### Recent pull-request activity
 
 | Pull request | Status |
 | :--- | :--- |
+| [microsoft/SharePoint-Embedded-VS-Code-Extension#50 · Fix #35: Show Development view with warning for non-admin users](https://github.com/microsoft/SharePoint-Embedded-VS-Code-Extension/pull/50) | Closed |
 | [microsoft/vscode#301176 · fix: correctly handle falsy values in HistoryNavigator._currentPosition](https://github.com/microsoft/vscode/pull/301176) | Closed |
 | [google/osv-scanner#3070 · fix: respect explicit false for license scanning](https://github.com/google/osv-scanner/pull/3070) | Closed |
 | [microsoft/vscode#301119 · fix: correct ArrayQueue boundaries in takeWhile and takeFromEndWhile](https://github.com/microsoft/vscode/pull/301119) | **Merged** |
@@ -140,7 +141,6 @@ Public pull requests, grouped by the repositories where I contributed.
 | [microsoft/vscode#305309 · Add upstream Cargo completion spec for terminal suggestions](https://github.com/microsoft/vscode/pull/305309) | **Merged** |
 | [google/googletest#5090 · Fix JSON timestamps to use UTC](https://github.com/google/googletest/pull/5090) | Open |
 | [google/osv-scanner#3083 · fix: return error when container image is missing](https://github.com/google/osv-scanner/pull/3083) | **Merged** |
-| [google/googletest#5082 · Preserve UTF-8 strings in JSON output](https://github.com/google/googletest/pull/5082) | **Merged** |
 
 </details>
 
